@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+
+
+/* Hero Section */
+.hero-section {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 250px;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Main Content */
+.main-contenue{
+  font-family: 'NunitoSans',sans-serif;
+  background: #fff;
+  text-align: center;
+  padding-top: 20px;
+  padding-bottom: 60px;
+}
+
+.main-contenue h1 {
+  padding-top: 60px;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #000000;
+}
+
+.subtitle {
+  color: #000000;
+  margin-bottom: 16px;
+  font-weight: 400;
+}
+
+.underline {
+  width: 430px;
+  height: 4px;
+  background: #1061ff;
+  margin: 0 auto 40px auto;
+  border-radius: 2px;
+}
+
+/* Cards Group */
+.card-group {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  background: #fff;
+  border: 1px solid #e3e3e3;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(40,60,120,0.04);
+  padding: 4px 5px 4px 5px;
+  width: 330px;
+  text-align: center;
+  transition: box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.5s;
+
+}
+
+.service-card:hover {
+  box-shadow: 0 4px 16px rgba(78, 77, 74, 0.08);
+  transform: scale(1.05s);
+  background-color: #efefef;
+}
+
+.service-icon {
+  margin-bottom: 40px;
+  font-size: 1.5rem;
+  padding-top: 10px;
+}
+
+.service-card h2 {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #000000;
+}
+
+.service-card p {
+  font-size: 15px;
+  color: #333;
+  line-height: 1.5;
+}
+
+.service-icon {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  background-size: 24px 24px;
+  opacity: .7;
+}
+
+

@@ -1,38 +1,89 @@
-.App {
-  text-align: center;
+
+
+.container-fluid{
+    color: #fff;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.navbarbrand{
+    color: #fff;
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+    font-size: 1.5em;
+    text-decoration: none;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.navlink {
+    color: #fff;
+    cursor: pointer;
+    font-size: 1.2em;
+    text-decoration: none;
+
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.navlink:hover{
+   
+   
+    font-style: italic;
+    color: #fff;
+    
+}
+
+.menu-burger{
+    background-color: #fff;
+    border: none;
+}
+
+
+/* Footer */
+.footer {
+
+  background: #222;
+  color: #fff;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 64px;
+  font-size: 17px;
+  flex-wrap: wrap;
 }
 
-.App-link {
-  color: #61dafb;
+.footer h6 {
+  font-family: "Nunito",sans-serif;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  font-size: 25px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+ul{
+  font-family: 'Nunito',sans serif;
+  cursor: pointer;
+}
+
+li:hover{
+    border-radius: 3px;
+    border: 1px solid white;
+    font-style: italic;   
+
+}
+
+.footer a {
+  font-family: "Nunito",sans-serif;;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+
+
+
+.bi{
+  font-size: 24px;
+  margin-right: 15px;
+  color: rgb(95, 95, 95);
+  cursor: pointer;
+  transition: 1.05;
+}
+
+.bi:hover{
+  transform: scale(1.2s);
+  color: #fff;
 }

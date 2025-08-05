@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+
+
+.legal-notice-container {
+  
+  background: #fff;
+  font-family: 'NunitoSans', sans-serif;
+}
+
+.legal-header {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.legal-header h1 {
+    font-size: 'Nunito Sans',sans serif;
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.header-underline {
+  width: 200px;
+  border: 3px solid #0854fa;
+  margin: 0 auto 40px auto;
+}
+
+.legal-accordion {
+  max-width: 1400px;
+  margin: 0 auto 350px auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(91,110,191,0.07);
+  padding-top: 80px;
+}
+
+.accordion-item {
+  
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.accordion-button {
+  background: #e7f0ff;
+  font-weight: 500;
+  font-size: 1.05rem;
+}
+
+.accordion-button:not(.collapsed) {
+  color: #1a276c;
+  background: #cbe0ff;
+}
+
+.accordion-body strong {
+  font-size: 1.15rem;
+}
+
+.accordion-body a {
+  color: #2366f2;
+  text-decoration: underline;
+}
+

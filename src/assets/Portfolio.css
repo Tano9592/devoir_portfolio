@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+
+.cardbanner{
+    padding-bottom: 80px;
+}
+
+.card-title{
+    font-size: 30px;
+}
+
+.card-body{
+    padding: 0px 0px;
+}
+
+.line-real{
+    width: 415px;
+    border: 1px solid #dddddd;
+
+
+}
+
+.btn-folio{
+    color: #ffffff;
+    text-decoration: none;   
+    padding: 10px 10px 10px 10px;
+    border-radius: 8px;
+    background-color: #2161c0;
+    transition: 0.5s;
+    
+}
+
+.btn-folio:hover{
+    transform: scale(1);
+}
+
+.folio:hover{
+    transform: scale(1.05);
+    background-color: #f8f8f8dc;
+}
+.folio{
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+
